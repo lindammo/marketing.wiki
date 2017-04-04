@@ -18,7 +18,7 @@ Area 508 Validation: Again, there is a site that agrees to Section 508 which imp
 
 Aggressive Analysis: There are numerous incredible apparatuses here, so I will say just a single combine. We Build Pages' Cool [SEO Tool](http://imguideforyou.blogspot.com/2017/03/the-professional-seo-tools.html) is an incredible place to get a depiction of your site contrasted with the rankings on specific catchphrases. 
 
-There is likewise a Yahoo! Site Explorer that gives incredible data about the quantity of pages filed in Yahoo! and also the quantity of backlinks that prompt a specific site. The quantities of Google and MSN when looking for "site: www.sitename." might be suspicious, yet Yahoo! data is generally very strong. 
+There is likewise a Yahoo! Site Explorer that gives incredible data about the quantity of pages filed in Yahoo! and also the quantity of backlinks that prompt a specific site. The quantities of Google and MSN when looking for "site: might be suspicious, yet Yahoo! data is generally very strong. 
 
 Interface Analysis: Again, there are many apparatuses accessible. We Build Pages has made another incredible apparatus with its Neat-O Backlink Checker. This instrument permits you to see the backlink of any site page and additionally the grapple content connection for these connections. Surprisingly better, the rundown report will demonstrate the quantity of times a specific stay express in the content is utilized, and in addition the aggregate number of one of a kind backlinks. See Yahoo Site Explorer! Additionally give data about the backlink for a specific site. 
 
